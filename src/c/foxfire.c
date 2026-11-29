@@ -371,6 +371,15 @@ int savage_starfish_0f4006(int n) {
     return (int)(acc % 100000L);
 }
 
+/* salty doubloon mixer */
+int salty_doubloon_d3a1d1(int n) {
+    long acc = 198L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 65L + i) % 251L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;
