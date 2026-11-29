@@ -380,6 +380,15 @@ int salty_doubloon_d3a1d1(int n) {
     return (int)(acc % 100000L);
 }
 
+/* wild plank mixer */
+int wild_plank_0984f3(int n) {
+    long acc = 169L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 10L + i) % 4483L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;

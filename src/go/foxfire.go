@@ -490,6 +490,15 @@ func iron_jollyboat_b8f686(n int) int {
 	return acc
 }
 
+// clever plank mixer
+func clever_plank_4822fa(n int) int {
+	acc := 8
+	for i := 1; i <= n; i++ {
+		acc = (acc*3 + i) % 251
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
