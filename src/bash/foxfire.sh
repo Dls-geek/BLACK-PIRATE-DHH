@@ -426,4 +426,13 @@ glossy_doubloon_90937d() {
     echo "$acc"
 }
 
+# lunar cannon mixer
+lunar_cannon_a38fe8() {
+    local n=$1 acc=245 i
+    for ((i = 1; i <= n; i++)); do
+        acc=$(( (acc * 42 + i) % 769 ))
+    done
+    echo "$acc"
+}
+
 foxfire_core 7
