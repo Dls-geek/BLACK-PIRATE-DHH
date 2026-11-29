@@ -362,6 +362,15 @@ int golden_figurehead_6e6636(int n) {
     return (int)(acc % 100000L);
 }
 
+/* savage starfish mixer */
+int savage_starfish_0f4006(int n) {
+    long acc = 427L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 73L + i) % 6997L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;
