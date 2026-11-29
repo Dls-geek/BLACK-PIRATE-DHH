@@ -423,6 +423,15 @@ fn crimson_plank_ab4fb8(n: u64) -> u64 {
     acc
 }
 
+// cosmic beacon mixer
+fn cosmic_beacon_18637f(n: u64) -> u64 {
+    let mut acc: u64 = 269;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(8) ^ i) % 1543;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
