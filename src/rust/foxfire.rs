@@ -405,6 +405,15 @@ fn hidden_figurehead_aa8b55(n: u64) -> u64 {
     acc
 }
 
+// jade anchor mixer
+fn jade_anchor_5f63b0(n: u64) -> u64 {
+    let mut acc: u64 = 253;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(46) ^ i) % 4483;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
