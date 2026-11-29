@@ -414,6 +414,15 @@ fn jade_anchor_5f63b0(n: u64) -> u64 {
     acc
 }
 
+// crimson plank mixer
+fn crimson_plank_ab4fb8(n: u64) -> u64 {
+    let mut acc: u64 = 37;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(30) ^ i) % 3571;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
