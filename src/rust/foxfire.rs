@@ -432,6 +432,15 @@ fn cosmic_beacon_18637f(n: u64) -> u64 {
     acc
 }
 
+// amber rumbarrel mixer
+fn amber_rumbarrel_2cf05a(n: u64) -> u64 {
+    let mut acc: u64 = 56;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(23) ^ i) % 4483;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
