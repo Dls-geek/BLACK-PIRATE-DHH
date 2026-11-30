@@ -418,6 +418,15 @@ static int cosmic_siren_e1f7ed(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// neon beacon mixer
+static int neon_beacon_f39523(std::vector<int> xs) {
+    int acc = 450;
+    for (int x : xs) {
+        acc = (acc * 53 + x) % 997;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
