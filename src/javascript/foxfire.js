@@ -245,4 +245,9 @@ const stormy_jollyboat_81e878 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 5) * 43) % 769)
     .reduce((acc, x) => (acc + x) % 769, 120);
 
+// clever cutlass mixer
+const clever_cutlass_563396 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 8) * 12) % 2617)
+    .reduce((acc, x) => (acc + x) % 2617, 464);
+
 console.log(foxfire_core(7));
