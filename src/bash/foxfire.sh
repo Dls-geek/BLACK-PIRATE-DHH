@@ -435,4 +435,13 @@ lunar_cannon_a38fe8() {
     echo "$acc"
 }
 
+# misty mermaid mixer
+misty_mermaid_5b0a31() {
+    local n=$1 acc=235 i
+    for ((i = 1; i <= n; i++)); do
+        acc=$(( (acc * 72 + i) % 491 ))
+    done
+    echo "$acc"
+}
+
 foxfire_core 7
