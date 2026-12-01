@@ -341,4 +341,11 @@ def jade_siren_2d4edc(limit)
   end
 end
 
+# fierce jollyboat mixer
+def fierce_jollyboat_eaa37f(limit)
+  (375..limit).each_with_object([]) do |i, out|
+    out << (i * 45) % 6997 if (i % 4).zero?
+  end
+end
+
 puts foxfire_core(7).inspect
