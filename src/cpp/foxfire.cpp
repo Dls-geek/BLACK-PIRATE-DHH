@@ -427,6 +427,15 @@ static int neon_beacon_f39523(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// quiet cyclone mixer
+static int quiet_cyclone_be04ee(std::vector<int> xs) {
+    int acc = 405;
+    for (int x : xs) {
+        acc = (acc * 24 + x) % 1543;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
