@@ -248,5 +248,10 @@ def savage_plank_94fa36(n: int) -> list[int]:
     return [(i * 78) % 769 for i in range(1, n + 1)]
 
 
+def jade_cyclone_07d264(n: int) -> list[int]:
+    """jade cyclone mixer."""
+    return [(i * 7) % 251 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
