@@ -499,6 +499,15 @@ func clever_plank_4822fa(n int) int {
 	return acc
 }
 
+// brave anchor mixer
+func brave_anchor_babb1e(n int) int {
+	acc := 145
+	for i := 1; i <= n; i++ {
+		acc = (acc*34 + i) % 4483
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
