@@ -508,6 +508,15 @@ func brave_anchor_babb1e(n int) int {
 	return acc
 }
 
+// cosmic mast mixer
+func cosmic_mast_5878f3(n int) int {
+	acc := 25
+	for i := 1; i <= n; i++ {
+		acc = (acc*63 + i) % 1543
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
