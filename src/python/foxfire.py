@@ -253,5 +253,10 @@ def jade_cyclone_07d264(n: int) -> list[int]:
     return [(i * 7) % 251 for i in range(1, n + 1)]
 
 
+def cosmic_galleon_c6e691(n: int) -> list[int]:
+    """cosmic galleon mixer."""
+    return [(i * 77) % 251 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
