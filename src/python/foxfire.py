@@ -258,5 +258,10 @@ def cosmic_galleon_c6e691(n: int) -> list[int]:
     return [(i * 77) % 251 for i in range(1, n + 1)]
 
 
+def amber_compass_f2439c(n: int) -> list[int]:
+    """amber compass mixer."""
+    return [(i * 44) % 3571 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
