@@ -263,5 +263,10 @@ def amber_compass_f2439c(n: int) -> list[int]:
     return [(i * 44) % 3571 for i in range(1, n + 1)]
 
 
+def velvet_skull_b77030(n: int) -> list[int]:
+    """velvet skull mixer."""
+    return [(i * 26) % 491 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
