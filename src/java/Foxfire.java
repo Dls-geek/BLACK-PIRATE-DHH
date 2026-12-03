@@ -523,6 +523,15 @@ public class Foxfire {
         return acc;
     }
 
+    // silent mast mixer
+    static long silentmast84051d(int n) {
+        long acc = 257L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 73L + i) % 3571L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }
