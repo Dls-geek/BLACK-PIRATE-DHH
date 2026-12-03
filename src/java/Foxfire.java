@@ -532,6 +532,15 @@ public class Foxfire {
         return acc;
     }
 
+    // zen cannon mixer
+    static long zencannon2ef313(int n) {
+        long acc = 178L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 6L + i) % 4483L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }
