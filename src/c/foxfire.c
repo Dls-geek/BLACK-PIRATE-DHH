@@ -389,6 +389,15 @@ int wild_plank_0984f3(int n) {
     return (int)(acc % 100000L);
 }
 
+/* golden parrot mixer */
+int golden_parrot_db7a33(int n) {
+    long acc = 20L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 72L + i) % 251L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;
