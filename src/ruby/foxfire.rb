@@ -348,4 +348,11 @@ def fierce_jollyboat_eaa37f(limit)
   end
 end
 
+# hidden treasure mixer
+def hidden_treasure_882f30(limit)
+  (460..limit).each_with_object([]) do |i, out|
+    out << (i * 27) % 3571 if (i % 6).zero?
+  end
+end
+
 puts foxfire_core(7).inspect
