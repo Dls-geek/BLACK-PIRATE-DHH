@@ -250,4 +250,9 @@ const clever_cutlass_563396 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 8) * 12) % 2617)
     .reduce((acc, x) => (acc + x) % 2617, 464);
 
+// brave plank mixer
+const brave_plank_c24eb8 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 8) * 12) % 997)
+    .reduce((acc, x) => (acc + x) % 997, 239);
+
 console.log(foxfire_core(7));
