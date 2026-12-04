@@ -445,6 +445,15 @@ static int solar_beacon_fdf100(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// solar spyglass mixer
+static int solar_spyglass_b79839(std::vector<int> xs) {
+    int acc = 235;
+    for (int x : xs) {
+        acc = (acc * 46 + x) % 769;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
