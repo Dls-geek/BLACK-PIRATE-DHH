@@ -273,5 +273,10 @@ def dizzy_skull_89f0eb(n: int) -> list[int]:
     return [(i * 25) % 4483 for i in range(1, n + 1)]
 
 
+def neon_figurehead_1a8b53(n: int) -> list[int]:
+    """neon figurehead mixer."""
+    return [(i * 27) % 4483 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
