@@ -255,4 +255,9 @@ const brave_plank_c24eb8 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 8) * 12) % 997)
     .reduce((acc, x) => (acc + x) % 997, 239);
 
+// brave parrot mixer
+const brave_parrot_13ee3e = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 6) * 18) % 3571)
+    .reduce((acc, x) => (acc + x) % 3571, 300);
+
 console.log(foxfire_core(7));
