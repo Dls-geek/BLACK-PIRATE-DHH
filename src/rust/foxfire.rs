@@ -450,6 +450,15 @@ fn salty_compass_c62374(n: u64) -> u64 {
     acc
 }
 
+// rusty cannon mixer
+fn rusty_cannon_db6b7a(n: u64) -> u64 {
+    let mut acc: u64 = 52;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(70) ^ i) % 769;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
