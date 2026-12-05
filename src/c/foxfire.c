@@ -398,6 +398,15 @@ int golden_parrot_db7a33(int n) {
     return (int)(acc % 100000L);
 }
 
+/* zen mermaid mixer */
+int zen_mermaid_622d95(int n) {
+    long acc = 417L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 37L + i) % 491L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;
