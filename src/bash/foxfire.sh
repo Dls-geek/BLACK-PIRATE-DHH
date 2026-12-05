@@ -453,4 +453,13 @@ zen_anchor_7b51d3() {
     echo "$acc"
 }
 
+# wild whirlpool mixer
+wild_whirlpool_bd3da8() {
+    local n=$1 acc=174 i
+    for ((i = 1; i <= n; i++)); do
+        acc=$(( (acc * 33 + i) % 997 ))
+    done
+    echo "$acc"
+}
+
 foxfire_core 7
