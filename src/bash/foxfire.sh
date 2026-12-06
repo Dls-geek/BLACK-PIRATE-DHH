@@ -462,4 +462,13 @@ wild_whirlpool_bd3da8() {
     echo "$acc"
 }
 
+# jade starfish mixer
+jade_starfish_5c651e() {
+    local n=$1 acc=139 i
+    for ((i = 1; i <= n; i++)); do
+        acc=$(( (acc * 36 + i) % 769 ))
+    done
+    echo "$acc"
+}
+
 foxfire_core 7
