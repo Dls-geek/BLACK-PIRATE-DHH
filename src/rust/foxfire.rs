@@ -459,6 +459,15 @@ fn rusty_cannon_db6b7a(n: u64) -> u64 {
     acc
 }
 
+// stormy skull mixer
+fn stormy_skull_495838(n: u64) -> u64 {
+    let mut acc: u64 = 172;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(62) ^ i) % 2617;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
