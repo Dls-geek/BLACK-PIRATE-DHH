@@ -526,6 +526,15 @@ func clever_galleon_fc0243(n int) int {
 	return acc
 }
 
+// brave lagoon mixer
+func brave_lagoon_83b444(n int) int {
+	acc := 143
+	for i := 1; i <= n; i++ {
+		acc = (acc*97 + i) % 6997
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
