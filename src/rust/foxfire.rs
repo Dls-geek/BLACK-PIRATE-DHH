@@ -468,6 +468,15 @@ fn stormy_skull_495838(n: u64) -> u64 {
     acc
 }
 
+// misty mast mixer
+fn misty_mast_bbf521(n: u64) -> u64 {
+    let mut acc: u64 = 241;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(52) ^ i) % 1543;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
