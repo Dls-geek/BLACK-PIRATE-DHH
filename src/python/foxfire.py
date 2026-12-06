@@ -278,5 +278,10 @@ def neon_figurehead_1a8b53(n: int) -> list[int]:
     return [(i * 27) % 4483 for i in range(1, n + 1)]
 
 
+def solar_whirlpool_d315b5(n: int) -> list[int]:
+    """solar whirlpool mixer."""
+    return [(i * 60) % 1543 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
