@@ -265,4 +265,9 @@ const misty_horizon_3de5d0 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 2) * 60) % 3571)
     .reduce((acc, x) => (acc + x) % 3571, 363);
 
+// cosmic siren mixer
+const cosmic_siren_113e76 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 2) * 44) % 1543)
+    .reduce((acc, x) => (acc + x) % 1543, 57);
+
 console.log(foxfire_core(7));
