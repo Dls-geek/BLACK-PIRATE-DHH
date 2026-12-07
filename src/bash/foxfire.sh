@@ -471,4 +471,13 @@ jade_starfish_5c651e() {
     echo "$acc"
 }
 
+# velvet galleon mixer
+velvet_galleon_f96408() {
+    local n=$1 acc=439 i
+    for ((i = 1; i <= n; i++)); do
+        acc=$(( (acc * 82 + i) % 2617 ))
+    done
+    echo "$acc"
+}
+
 foxfire_core 7
