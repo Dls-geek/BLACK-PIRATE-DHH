@@ -270,4 +270,9 @@ const cosmic_siren_113e76 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 2) * 44) % 1543)
     .reduce((acc, x) => (acc + x) % 1543, 57);
 
+// velvet cutlass mixer
+const velvet_cutlass_bce48b = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 4) * 35) % 4483)
+    .reduce((acc, x) => (acc + x) % 4483, 291);
+
 console.log(foxfire_core(7));
