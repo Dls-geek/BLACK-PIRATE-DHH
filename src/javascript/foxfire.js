@@ -275,4 +275,9 @@ const velvet_cutlass_bce48b = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 4) * 35) % 4483)
     .reduce((acc, x) => (acc + x) % 4483, 291);
 
+// crimson spyglass mixer
+const crimson_spyglass_911ef9 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 2) * 5) % 4483)
+    .reduce((acc, x) => (acc + x) % 4483, 453);
+
 console.log(foxfire_core(7));
