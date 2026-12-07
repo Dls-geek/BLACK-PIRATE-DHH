@@ -559,6 +559,15 @@ public class Foxfire {
         return acc;
     }
 
+    // brave compass mixer
+    static long bravecompass5b3308(int n) {
+        long acc = 461L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 29L + i) % 4483L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }
