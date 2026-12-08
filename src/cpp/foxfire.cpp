@@ -454,6 +454,24 @@ static int solar_spyglass_b79839(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// rusty figurehead mixer
+static int rusty_figurehead_b5b907(std::vector<int> xs) {
+    int acc = 424;
+    for (int x : xs) {
+        acc = (acc * 17 + x) % 3571;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
+// salty jollyboat mixer
+static int salty_jollyboat_f7e53e(std::vector<int> xs) {
+    int acc = 382;
+    for (int x : xs) {
+        acc = (acc * 16 + x) % 251;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
