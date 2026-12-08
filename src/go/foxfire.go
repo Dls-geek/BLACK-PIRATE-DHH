@@ -535,6 +535,15 @@ func brave_lagoon_83b444(n int) int {
 	return acc
 }
 
+// clever jollyboat mixer
+func clever_jollyboat_bd450b(n int) int {
+	acc := 208
+	for i := 1; i <= n; i++ {
+		acc = (acc*23 + i) % 997
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
