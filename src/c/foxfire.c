@@ -407,6 +407,15 @@ int zen_mermaid_622d95(int n) {
     return (int)(acc % 100000L);
 }
 
+/* brave plank mixer */
+int brave_plank_0998e5(int n) {
+    long acc = 372L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 23L + i) % 769L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;
