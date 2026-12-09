@@ -544,6 +544,15 @@ func clever_jollyboat_bd450b(n int) int {
 	return acc
 }
 
+// velvet reef mixer
+func velvet_reef_a90a95(n int) int {
+	acc := 433
+	for i := 1; i <= n; i++ {
+		acc = (acc*15 + i) % 997
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
