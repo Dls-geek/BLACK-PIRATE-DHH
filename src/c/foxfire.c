@@ -416,6 +416,15 @@ int brave_plank_0998e5(int n) {
     return (int)(acc % 100000L);
 }
 
+/* salty skull mixer */
+int salty_skull_4a6657(int n) {
+    long acc = 373L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 92L + i) % 997L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;

@@ -477,6 +477,15 @@ fn misty_mast_bbf521(n: u64) -> u64 {
     acc
 }
 
+// stormy spyglass mixer
+fn stormy_spyglass_79832e(n: u64) -> u64 {
+    let mut acc: u64 = 474;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(42) ^ i) % 251;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
