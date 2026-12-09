@@ -480,4 +480,13 @@ velvet_galleon_f96408() {
     echo "$acc"
 }
 
+# zen treasure mixer
+zen_treasure_1a39f7() {
+    local n=$1 acc=11 i
+    for ((i = 1; i <= n; i++)); do
+        acc=$(( (acc * 80 + i) % 1543 ))
+    done
+    echo "$acc"
+}
+
 foxfire_core 7
