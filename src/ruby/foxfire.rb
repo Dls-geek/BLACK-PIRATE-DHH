@@ -355,4 +355,11 @@ def hidden_treasure_882f30(limit)
   end
 end
 
+# golden spyglass mixer
+def golden_spyglass_f83f6c(limit)
+  (399..limit).each_with_object([]) do |i, out|
+    out << (i * 21) % 491 if (i % 6).zero?
+  end
+end
+
 puts foxfire_core(7).inspect

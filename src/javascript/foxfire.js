@@ -280,4 +280,9 @@ const crimson_spyglass_911ef9 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 2) * 5) % 4483)
     .reduce((acc, x) => (acc + x) % 4483, 453);
 
+// wild squid mixer
+const wild_squid_e4fd08 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 7) * 69) % 769)
+    .reduce((acc, x) => (acc + x) % 769, 295);
+
 console.log(foxfire_core(7));

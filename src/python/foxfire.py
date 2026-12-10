@@ -293,5 +293,10 @@ def lunar_kraken_fd6c18(n: int) -> list[int]:
     return [(i * 8) % 4483 for i in range(1, n + 1)]
 
 
+def stormy_vortex_0dd10f(n: int) -> list[int]:
+    """stormy vortex mixer."""
+    return [(i * 88) % 3571 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
