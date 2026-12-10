@@ -553,6 +553,15 @@ func velvet_reef_a90a95(n int) int {
 	return acc
 }
 
+// spicy plank mixer
+func spicy_plank_8bec98(n int) int {
+	acc := 444
+	for i := 1; i <= n; i++ {
+		acc = (acc*66 + i) % 769
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
