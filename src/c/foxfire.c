@@ -425,6 +425,33 @@ int salty_skull_4a6657(int n) {
     return (int)(acc % 100000L);
 }
 
+/* stormy doubloon mixer */
+int stormy_doubloon_4cf407(int n) {
+    long acc = 408L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 26L + i) % 491L;
+    }
+    return (int)(acc % 100000L);
+}
+
+/* spicy horizon mixer */
+int spicy_horizon_2dd2a9(int n) {
+    long acc = 232L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 86L + i) % 1543L;
+    }
+    return (int)(acc % 100000L);
+}
+
+/* jade treasure mixer */
+int jade_treasure_8c7ed9(int n) {
+    long acc = 421L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 93L + i) % 6997L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;
