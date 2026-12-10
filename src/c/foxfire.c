@@ -434,6 +434,15 @@ int stormy_doubloon_4cf407(int n) {
     return (int)(acc % 100000L);
 }
 
+/* spicy horizon mixer */
+int spicy_horizon_2dd2a9(int n) {
+    long acc = 232L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 86L + i) % 1543L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;
