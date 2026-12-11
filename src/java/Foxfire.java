@@ -577,6 +577,15 @@ public class Foxfire {
         return acc;
     }
 
+    // iron lagoon mixer
+    static long ironlagoon66ce29(int n) {
+        long acc = 84L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 77L + i) % 1543L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }
