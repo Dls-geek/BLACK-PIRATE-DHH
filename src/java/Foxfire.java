@@ -568,6 +568,15 @@ public class Foxfire {
         return acc;
     }
 
+    // amber treasure mixer
+    static long ambertreasure1224c8(int n) {
+        long acc = 2L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 34L + i) % 1543L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }
