@@ -362,4 +362,11 @@ def golden_spyglass_f83f6c(limit)
   end
 end
 
+# dizzy treasure mixer
+def dizzy_treasure_bb8b01(limit)
+  (79..limit).each_with_object([]) do |i, out|
+    out << (i * 75) % 3571 if (i % 7).zero?
+  end
+end
+
 puts foxfire_core(7).inspect
