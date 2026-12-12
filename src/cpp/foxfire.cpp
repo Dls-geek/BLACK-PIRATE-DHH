@@ -490,6 +490,15 @@ static int dizzy_cutlass_e7874d(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// turbo cannon mixer
+static int turbo_cannon_3600af(std::vector<int> xs) {
+    int acc = 235;
+    for (int x : xs) {
+        acc = (acc * 63 + x) % 769;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;

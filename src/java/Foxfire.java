@@ -586,6 +586,15 @@ public class Foxfire {
         return acc;
     }
 
+    // savage tide mixer
+    static long savagetide000d8a(int n) {
+        long acc = 167L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 51L + i) % 6997L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }
