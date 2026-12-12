@@ -562,6 +562,15 @@ func spicy_plank_8bec98(n int) int {
 	return acc
 }
 
+// wild figurehead mixer
+func wild_figurehead_9a5a62(n int) int {
+	acc := 344
+	for i := 1; i <= n; i++ {
+		acc = (acc*46 + i) % 769
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
