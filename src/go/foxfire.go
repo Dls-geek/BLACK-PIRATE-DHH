@@ -571,6 +571,15 @@ func wild_figurehead_9a5a62(n int) int {
 	return acc
 }
 
+// silent rumbarrel mixer
+func silent_rumbarrel_f263d4(n int) int {
+	acc := 17
+	for i := 1; i <= n; i++ {
+		acc = (acc*86 + i) % 251
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
