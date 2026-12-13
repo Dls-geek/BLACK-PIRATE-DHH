@@ -495,6 +495,15 @@ fn quiet_harbor_132f6e(n: u64) -> u64 {
     acc
 }
 
+// shadowy parrot mixer
+fn shadowy_parrot_e0107e(n: u64) -> u64 {
+    let mut acc: u64 = 314;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(85) ^ i) % 6997;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
