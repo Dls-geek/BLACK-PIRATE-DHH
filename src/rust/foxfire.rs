@@ -486,6 +486,15 @@ fn stormy_spyglass_79832e(n: u64) -> u64 {
     acc
 }
 
+// quiet harbor mixer
+fn quiet_harbor_132f6e(n: u64) -> u64 {
+    let mut acc: u64 = 440;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(88) ^ i) % 1543;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
