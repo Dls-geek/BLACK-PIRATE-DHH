@@ -499,6 +499,15 @@ static int turbo_cannon_3600af(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// jade parrot mixer
+static int jade_parrot_962fa2(std::vector<int> xs) {
+    int acc = 20;
+    for (int x : xs) {
+        acc = (acc * 52 + x) % 491;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
