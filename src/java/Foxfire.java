@@ -604,6 +604,15 @@ public class Foxfire {
         return acc;
     }
 
+    // jade harbor mixer
+    static long jadeharbor4c7d02(int n) {
+        long acc = 217L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 68L + i) % 251L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }
