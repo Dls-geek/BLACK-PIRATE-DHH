@@ -504,6 +504,15 @@ fn shadowy_parrot_e0107e(n: u64) -> u64 {
     acc
 }
 
+// brave vortex mixer
+fn brave_vortex_93b246(n: u64) -> u64 {
+    let mut acc: u64 = 220;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(48) ^ i) % 251;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }

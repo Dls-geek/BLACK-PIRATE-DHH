@@ -452,6 +452,24 @@ int jade_treasure_8c7ed9(int n) {
     return (int)(acc % 100000L);
 }
 
+/* ghostly parrot mixer */
+int ghostly_parrot_9ebd70(int n) {
+    long acc = 59L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 9L + i) % 769L;
+    }
+    return (int)(acc % 100000L);
+}
+
+/* golden vortex mixer */
+int golden_vortex_9d5875(int n) {
+    long acc = 306L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 53L + i) % 997L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;

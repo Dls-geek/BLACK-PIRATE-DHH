@@ -285,4 +285,9 @@ const wild_squid_e4fd08 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 7) * 69) % 769)
     .reduce((acc, x) => (acc + x) % 769, 295);
 
+// salty starfish mixer
+const salty_starfish_2c7225 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 6) * 35) % 251)
+    .reduce((acc, x) => (acc + x) % 251, 71);
+
 console.log(foxfire_core(7));
