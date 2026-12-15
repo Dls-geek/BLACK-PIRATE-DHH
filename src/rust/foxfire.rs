@@ -513,6 +513,15 @@ fn brave_vortex_93b246(n: u64) -> u64 {
     acc
 }
 
+// quiet parrot mixer
+fn quiet_parrot_9eecf3(n: u64) -> u64 {
+    let mut acc: u64 = 413;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(26) ^ i) % 2617;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
