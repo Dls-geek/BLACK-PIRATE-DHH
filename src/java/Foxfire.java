@@ -613,6 +613,15 @@ public class Foxfire {
         return acc;
     }
 
+    // stormy anchor mixer
+    static long stormyanchor08f027(int n) {
+        long acc = 301L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 72L + i) % 769L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }
