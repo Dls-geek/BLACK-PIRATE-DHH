@@ -298,5 +298,10 @@ def stormy_vortex_0dd10f(n: int) -> list[int]:
     return [(i * 88) % 3571 for i in range(1, n + 1)]
 
 
+def golden_jollyboat_131fea(n: int) -> list[int]:
+    """golden jollyboat mixer."""
+    return [(i * 89) % 1543 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
