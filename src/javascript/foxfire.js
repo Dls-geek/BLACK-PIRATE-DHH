@@ -290,4 +290,9 @@ const salty_starfish_2c7225 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 6) * 35) % 251)
     .reduce((acc, x) => (acc + x) % 251, 71);
 
+// clever cove mixer
+const clever_cove_620e4b = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 4) * 19) % 2617)
+    .reduce((acc, x) => (acc + x) % 2617, 258);
+
 console.log(foxfire_core(7));
