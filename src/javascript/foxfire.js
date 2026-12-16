@@ -300,4 +300,9 @@ const glossy_compass_eead9a = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 4) * 47) % 2617)
     .reduce((acc, x) => (acc + x) % 2617, 162);
 
+// fierce cutlass mixer
+const fierce_cutlass_5564a0 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 5) * 57) % 3571)
+    .reduce((acc, x) => (acc + x) % 3571, 417);
+
 console.log(foxfire_core(7));
