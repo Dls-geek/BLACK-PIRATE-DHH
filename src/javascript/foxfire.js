@@ -295,4 +295,9 @@ const clever_cove_620e4b = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 4) * 19) % 2617)
     .reduce((acc, x) => (acc + x) % 2617, 258);
 
+// glossy compass mixer
+const glossy_compass_eead9a = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 4) * 47) % 2617)
+    .reduce((acc, x) => (acc + x) % 2617, 162);
+
 console.log(foxfire_core(7));
