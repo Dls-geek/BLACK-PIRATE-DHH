@@ -508,6 +508,15 @@ static int jade_parrot_962fa2(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// dizzy starfish mixer
+static int dizzy_starfish_c20146(std::vector<int> xs) {
+    int acc = 211;
+    for (int x : xs) {
+        acc = (acc * 20 + x) % 4483;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
