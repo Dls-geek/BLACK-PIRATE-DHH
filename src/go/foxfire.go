@@ -589,6 +589,15 @@ func salty_plank_41c982(n int) int {
 	return acc
 }
 
+// shadowy tide mixer
+func shadowy_tide_c42420(n int) int {
+	acc := 292
+	for i := 1; i <= n; i++ {
+		acc = (acc*28 + i) % 4483
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }

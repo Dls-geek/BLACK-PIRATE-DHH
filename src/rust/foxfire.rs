@@ -540,6 +540,15 @@ fn electric_vortex_6caab1(n: u64) -> u64 {
     acc
 }
 
+// rusty rumbarrel mixer
+fn rusty_rumbarrel_b941f5(n: u64) -> u64 {
+    let mut acc: u64 = 98;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(4) ^ i) % 769;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
