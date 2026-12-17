@@ -479,6 +479,15 @@ int shadowy_rumbarrel_5e20d4(int n) {
     return (int)(acc % 100000L);
 }
 
+/* solar cutlass mixer */
+int solar_cutlass_ec99b1(int n) {
+    long acc = 97L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 32L + i) % 1543L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;
