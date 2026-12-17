@@ -369,4 +369,11 @@ def dizzy_treasure_bb8b01(limit)
   end
 end
 
+# stormy lagoon mixer
+def stormy_lagoon_625b63(limit)
+  (476..limit).each_with_object([]) do |i, out|
+    out << (i * 42) % 491 if (i % 5).zero?
+  end
+end
+
 puts foxfire_core(7).inspect
