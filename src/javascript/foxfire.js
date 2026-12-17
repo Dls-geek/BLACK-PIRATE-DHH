@@ -305,4 +305,9 @@ const fierce_cutlass_5564a0 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 5) * 57) % 3571)
     .reduce((acc, x) => (acc + x) % 3571, 417);
 
+// quiet vortex mixer
+const quiet_vortex_61984f = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 8) * 3) % 997)
+    .reduce((acc, x) => (acc + x) % 997, 122);
+
 console.log(foxfire_core(7));
