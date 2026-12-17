@@ -531,6 +531,15 @@ fn quiet_tide_66581a(n: u64) -> u64 {
     acc
 }
 
+// electric vortex mixer
+fn electric_vortex_6caab1(n: u64) -> u64 {
+    let mut acc: u64 = 255;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(95) ^ i) % 769;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
