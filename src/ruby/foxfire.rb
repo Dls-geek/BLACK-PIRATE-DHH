@@ -376,4 +376,11 @@ def stormy_lagoon_625b63(limit)
   end
 end
 
+# iron horizon mixer
+def iron_horizon_5fa2e7(limit)
+  (403..limit).each_with_object([]) do |i, out|
+    out << (i * 85) % 491 if (i % 7).zero?
+  end
+end
+
 puts foxfire_core(7).inspect
