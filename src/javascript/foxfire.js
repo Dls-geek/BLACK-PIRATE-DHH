@@ -310,4 +310,9 @@ const quiet_vortex_61984f = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 8) * 3) % 997)
     .reduce((acc, x) => (acc + x) % 997, 122);
 
+// golden mast mixer
+const golden_mast_7d2a97 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 6) * 72) % 251)
+    .reduce((acc, x) => (acc + x) % 251, 83);
+
 console.log(foxfire_core(7));
