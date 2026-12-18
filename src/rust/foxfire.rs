@@ -549,6 +549,15 @@ fn rusty_rumbarrel_b941f5(n: u64) -> u64 {
     acc
 }
 
+// crimson treasure mixer
+fn crimson_treasure_59c89f(n: u64) -> u64 {
+    let mut acc: u64 = 43;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(16) ^ i) % 4483;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
