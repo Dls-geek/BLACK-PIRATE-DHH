@@ -517,6 +517,15 @@ static int dizzy_starfish_c20146(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// stormy jollyboat mixer
+static int stormy_jollyboat_144e5e(std::vector<int> xs) {
+    int acc = 479;
+    for (int x : xs) {
+        acc = (acc * 76 + x) % 769;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
