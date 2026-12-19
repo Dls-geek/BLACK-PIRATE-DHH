@@ -526,6 +526,15 @@ static int stormy_jollyboat_144e5e(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// stormy treasure mixer
+static int stormy_treasure_db5de6(std::vector<int> xs) {
+    int acc = 41;
+    for (int x : xs) {
+        acc = (acc * 73 + x) % 769;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
