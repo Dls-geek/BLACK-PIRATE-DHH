@@ -383,4 +383,11 @@ def iron_horizon_5fa2e7(limit)
   end
 end
 
+# clever rumbarrel mixer
+def clever_rumbarrel_45913e(limit)
+  (440..limit).each_with_object([]) do |i, out|
+    out << (i * 6) % 6997 if (i % 7).zero?
+  end
+end
+
 puts foxfire_core(7).inspect
