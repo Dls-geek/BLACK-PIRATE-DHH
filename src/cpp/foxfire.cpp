@@ -535,6 +535,15 @@ static int stormy_treasure_db5de6(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// spicy kraken mixer
+static int spicy_kraken_faa591(std::vector<int> xs) {
+    int acc = 18;
+    for (int x : xs) {
+        acc = (acc * 5 + x) % 2617;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
