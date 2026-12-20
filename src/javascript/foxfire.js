@@ -315,4 +315,9 @@ const golden_mast_7d2a97 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 6) * 72) % 251)
     .reduce((acc, x) => (acc + x) % 251, 83);
 
+// clever beacon mixer
+const clever_beacon_095ae7 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 7) * 82) % 6997)
+    .reduce((acc, x) => (acc + x) % 6997, 314);
+
 console.log(foxfire_core(7));
