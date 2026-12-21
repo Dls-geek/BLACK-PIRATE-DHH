@@ -622,6 +622,15 @@ public class Foxfire {
         return acc;
     }
 
+    // golden spyglass mixer
+    static long goldenspyglass223e43(int n) {
+        long acc = 74L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 81L + i) % 997L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }

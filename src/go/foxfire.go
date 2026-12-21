@@ -625,6 +625,15 @@ func electric_tide_52e05c(n int) int {
 	return acc
 }
 
+// fierce reef mixer
+func fierce_reef_f427fd(n int) int {
+	acc := 167
+	for i := 1; i <= n; i++ {
+		acc = (acc*51 + i) % 491
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }

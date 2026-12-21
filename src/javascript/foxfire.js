@@ -320,4 +320,9 @@ const clever_beacon_095ae7 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 7) * 82) % 6997)
     .reduce((acc, x) => (acc + x) % 6997, 314);
 
+// cosmic doubloon mixer
+const cosmic_doubloon_0085f1 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 8) * 38) % 4483)
+    .reduce((acc, x) => (acc + x) % 4483, 473);
+
 console.log(foxfire_core(7));
