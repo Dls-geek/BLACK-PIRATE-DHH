@@ -634,6 +634,15 @@ func fierce_reef_f427fd(n int) int {
 	return acc
 }
 
+// wild treasure mixer
+func wild_treasure_3e8596(n int) int {
+	acc := 68
+	for i := 1; i <= n; i++ {
+		acc = (acc*31 + i) % 1543
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
