@@ -631,6 +631,15 @@ public class Foxfire {
         return acc;
     }
 
+    // electric starfish mixer
+    static long electricstarfishbdbe4e(int n) {
+        long acc = 143L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 37L + i) % 997L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }
