@@ -325,4 +325,9 @@ const cosmic_doubloon_0085f1 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 8) * 38) % 4483)
     .reduce((acc, x) => (acc + x) % 4483, 473);
 
+// solar mast mixer
+const solar_mast_6ce449 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 5) * 75) % 997)
+    .reduce((acc, x) => (acc + x) % 997, 291);
+
 console.log(foxfire_core(7));
