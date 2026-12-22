@@ -489,4 +489,13 @@ zen_treasure_1a39f7() {
     echo "$acc"
 }
 
+# ghostly jollyboat mixer
+ghostly_jollyboat_43513b() {
+    local n=$1 acc=471 i
+    for ((i = 1; i <= n; i++)); do
+        acc=$(( (acc * 17 + i) % 251 ))
+    done
+    echo "$acc"
+}
+
 foxfire_core 7
