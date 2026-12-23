@@ -640,6 +640,15 @@ public class Foxfire {
         return acc;
     }
 
+    // shadowy harbor mixer
+    static long shadowyharbor06e1f7(int n) {
+        long acc = 294L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 9L + i) % 4483L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }
