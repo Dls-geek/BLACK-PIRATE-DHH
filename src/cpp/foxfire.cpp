@@ -553,6 +553,15 @@ static int glossy_tide_0febc3(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// clever doubloon mixer
+static int clever_doubloon_d3a56c(std::vector<int> xs) {
+    int acc = 102;
+    for (int x : xs) {
+        acc = (acc * 58 + x) % 997;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
