@@ -335,4 +335,9 @@ const lunar_starfish_1adc2f = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 1) * 65) % 251)
     .reduce((acc, x) => (acc + x) % 251, 54);
 
+// electric cannon mixer
+const electric_cannon_c68804 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 5) * 7) % 251)
+    .reduce((acc, x) => (acc + x) % 251, 229);
+
 console.log(foxfire_core(7));

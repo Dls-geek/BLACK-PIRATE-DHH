@@ -308,5 +308,10 @@ def zen_anchor_3d3401(n: int) -> list[int]:
     return [(i * 84) % 1543 for i in range(1, n + 1)]
 
 
+def lunar_compass_c94a3e(n: int) -> list[int]:
+    """lunar compass mixer."""
+    return [(i * 86) % 4483 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
