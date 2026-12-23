@@ -303,5 +303,10 @@ def golden_jollyboat_131fea(n: int) -> list[int]:
     return [(i * 89) % 1543 for i in range(1, n + 1)]
 
 
+def zen_anchor_3d3401(n: int) -> list[int]:
+    """zen anchor mixer."""
+    return [(i * 84) % 1543 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
