@@ -330,4 +330,9 @@ const solar_mast_6ce449 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 5) * 75) % 997)
     .reduce((acc, x) => (acc + x) % 997, 291);
 
+// lunar starfish mixer
+const lunar_starfish_1adc2f = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 1) * 65) % 251)
+    .reduce((acc, x) => (acc + x) % 251, 54);
+
 console.log(foxfire_core(7));
