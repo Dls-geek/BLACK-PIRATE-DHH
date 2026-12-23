@@ -562,6 +562,15 @@ static int clever_doubloon_d3a56c(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// dizzy harbor mixer
+static int dizzy_harbor_670898(std::vector<int> xs) {
+    int acc = 161;
+    for (int x : xs) {
+        acc = (acc * 92 + x) % 1543;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
