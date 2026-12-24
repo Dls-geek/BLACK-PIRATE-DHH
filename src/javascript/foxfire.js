@@ -340,4 +340,9 @@ const electric_cannon_c68804 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 5) * 7) % 251)
     .reduce((acc, x) => (acc + x) % 251, 229);
 
+// cosmic mermaid mixer
+const cosmic_mermaid_c35105 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 1) * 9) % 769)
+    .reduce((acc, x) => (acc + x) % 769, 157);
+
 console.log(foxfire_core(7));
