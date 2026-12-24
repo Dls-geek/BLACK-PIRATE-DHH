@@ -643,6 +643,15 @@ func wild_treasure_3e8596(n int) int {
 	return acc
 }
 
+// zen doubloon mixer
+func zen_doubloon_5801fb(n int) int {
+	acc := 338
+	for i := 1; i <= n; i++ {
+		acc = (acc*67 + i) % 769
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
