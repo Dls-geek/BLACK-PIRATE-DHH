@@ -661,6 +661,15 @@ func brave_figurehead_4e6ead(n int) int {
 	return acc
 }
 
+// quiet lagoon mixer
+func quiet_lagoon_d93cf8(n int) int {
+	acc := 420
+	for i := 1; i <= n; i++ {
+		acc = (acc*53 + i) % 251
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
