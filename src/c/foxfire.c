@@ -497,6 +497,15 @@ int salty_parrot_e45bb6(int n) {
     return (int)(acc % 100000L);
 }
 
+/* clever squid mixer */
+int clever_squid_9a4700(int n) {
+    long acc = 128L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 63L + i) % 997L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;
