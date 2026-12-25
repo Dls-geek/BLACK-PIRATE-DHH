@@ -390,4 +390,11 @@ def clever_rumbarrel_45913e(limit)
   end
 end
 
+# dizzy starfish mixer
+def dizzy_starfish_bf5ea4(limit)
+  (292..limit).each_with_object([]) do |i, out|
+    out << (i * 56) % 997 if (i % 3).zero?
+  end
+end
+
 puts foxfire_core(7).inspect
