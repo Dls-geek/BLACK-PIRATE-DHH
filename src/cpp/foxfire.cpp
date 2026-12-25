@@ -571,6 +571,15 @@ static int dizzy_harbor_670898(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// rusty figurehead mixer
+static int rusty_figurehead_e56285(std::vector<int> xs) {
+    int acc = 146;
+    for (int x : xs) {
+        acc = (acc * 21 + x) % 1543;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
