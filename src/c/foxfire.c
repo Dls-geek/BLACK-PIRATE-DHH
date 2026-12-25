@@ -488,6 +488,15 @@ int solar_cutlass_ec99b1(int n) {
     return (int)(acc % 100000L);
 }
 
+/* salty parrot mixer */
+int salty_parrot_e45bb6(int n) {
+    long acc = 234L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 70L + i) % 491L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;
