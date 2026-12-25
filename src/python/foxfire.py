@@ -313,5 +313,10 @@ def lunar_compass_c94a3e(n: int) -> list[int]:
     return [(i * 86) % 4483 for i in range(1, n + 1)]
 
 
+def amber_beacon_672daf(n: int) -> list[int]:
+    """amber beacon mixer."""
+    return [(i * 4) % 491 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
