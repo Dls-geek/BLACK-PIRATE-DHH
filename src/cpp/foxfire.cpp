@@ -580,6 +580,15 @@ static int rusty_figurehead_e56285(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// hidden squid mixer
+static int hidden_squid_17377d(std::vector<int> xs) {
+    int acc = 145;
+    for (int x : xs) {
+        acc = (acc * 32 + x) % 2617;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
