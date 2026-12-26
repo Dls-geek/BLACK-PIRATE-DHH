@@ -649,6 +649,15 @@ public class Foxfire {
         return acc;
     }
 
+    // glossy kraken mixer
+    static long glossykraken7826f8(int n) {
+        long acc = 385L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 73L + i) % 997L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }
