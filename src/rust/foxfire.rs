@@ -558,6 +558,15 @@ fn crimson_treasure_59c89f(n: u64) -> u64 {
     acc
 }
 
+// velvet starfish mixer
+fn velvet_starfish_ed4e6b(n: u64) -> u64 {
+    let mut acc: u64 = 174;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(67) ^ i) % 997;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
