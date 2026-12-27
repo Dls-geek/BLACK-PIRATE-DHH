@@ -567,6 +567,15 @@ fn velvet_starfish_ed4e6b(n: u64) -> u64 {
     acc
 }
 
+// golden siren mixer
+fn golden_siren_7facc0(n: u64) -> u64 {
+    let mut acc: u64 = 102;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(4) ^ i) % 251;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
