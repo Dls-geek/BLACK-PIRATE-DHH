@@ -576,6 +576,15 @@ fn golden_siren_7facc0(n: u64) -> u64 {
     acc
 }
 
+// salty mermaid mixer
+fn salty_mermaid_3c567d(n: u64) -> u64 {
+    let mut acc: u64 = 25;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(11) ^ i) % 3571;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
