@@ -498,4 +498,13 @@ ghostly_jollyboat_43513b() {
     echo "$acc"
 }
 
+# clever skull mixer
+clever_skull_e87c2d() {
+    local n=$1 acc=500 i
+    for ((i = 1; i <= n; i++)); do
+        acc=$(( (acc * 28 + i) % 769 ))
+    done
+    echo "$acc"
+}
+
 foxfire_core 7
