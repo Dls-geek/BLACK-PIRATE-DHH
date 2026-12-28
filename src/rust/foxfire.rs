@@ -585,6 +585,15 @@ fn salty_mermaid_3c567d(n: u64) -> u64 {
     acc
 }
 
+// salty figurehead mixer
+fn salty_figurehead_fb64f0(n: u64) -> u64 {
+    let mut acc: u64 = 3;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(21) ^ i) % 2617;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
