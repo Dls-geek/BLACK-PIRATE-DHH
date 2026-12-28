@@ -404,4 +404,11 @@ def hidden_anchor_e07d7e(limit)
   end
 end
 
+# glossy starfish mixer
+def glossy_starfish_e54835(limit)
+  (77..limit).each_with_object([]) do |i, out|
+    out << (i * 69) % 251 if (i % 5).zero?
+  end
+end
+
 puts foxfire_core(7).inspect
