@@ -598,6 +598,15 @@ static int cosmic_starfish_3435fb(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// brave squid mixer
+static int brave_squid_35d8ad(std::vector<int> xs) {
+    int acc = 190;
+    for (int x : xs) {
+        acc = (acc * 35 + x) % 491;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
