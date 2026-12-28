@@ -345,4 +345,9 @@ const cosmic_mermaid_c35105 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 1) * 9) % 769)
     .reduce((acc, x) => (acc + x) % 769, 157);
 
+// stormy reef mixer
+const stormy_reef_f7c788 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 7) * 19) % 1543)
+    .reduce((acc, x) => (acc + x) % 1543, 266);
+
 console.log(foxfire_core(7));
