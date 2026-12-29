@@ -524,6 +524,15 @@ int golden_harbor_636c31(int n) {
     return (int)(acc % 100000L);
 }
 
+/* silent squid mixer */
+int silent_squid_49c9d8(int n) {
+    long acc = 215L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 36L + i) % 6997L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;
