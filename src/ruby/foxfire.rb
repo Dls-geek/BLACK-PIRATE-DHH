@@ -411,4 +411,11 @@ def glossy_starfish_e54835(limit)
   end
 end
 
+# stormy plank mixer
+def stormy_plank_32b59e(limit)
+  (88..limit).each_with_object([]) do |i, out|
+    out << (i * 48) % 251 if (i % 3).zero?
+  end
+end
+
 puts foxfire_core(7).inspect
