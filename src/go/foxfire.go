@@ -670,6 +670,15 @@ func quiet_lagoon_d93cf8(n int) int {
 	return acc
 }
 
+// golden skull mixer
+func golden_skull_37ef42(n int) int {
+	acc := 331
+	for i := 1; i <= n; i++ {
+		acc = (acc*15 + i) % 4483
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }

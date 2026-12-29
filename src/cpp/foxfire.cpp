@@ -607,6 +607,15 @@ static int brave_squid_35d8ad(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// jade kraken mixer
+static int jade_kraken_56e654(std::vector<int> xs) {
+    int acc = 387;
+    for (int x : xs) {
+        acc = (acc * 4 + x) % 769;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
