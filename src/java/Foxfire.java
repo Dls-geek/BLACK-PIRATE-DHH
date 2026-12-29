@@ -685,6 +685,15 @@ public class Foxfire {
         return acc;
     }
 
+    // brave cannon mixer
+    static long bravecannonfa9dc3(int n) {
+        long acc = 416L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 85L + i) % 769L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }
