@@ -594,6 +594,15 @@ fn salty_figurehead_fb64f0(n: u64) -> u64 {
     acc
 }
 
+// shadowy tide mixer
+fn shadowy_tide_2c9227(n: u64) -> u64 {
+    let mut acc: u64 = 156;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(8) ^ i) % 3571;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
