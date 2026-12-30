@@ -603,6 +603,15 @@ fn shadowy_tide_2c9227(n: u64) -> u64 {
     acc
 }
 
+// fierce galleon mixer
+fn fierce_galleon_b3d2f8(n: u64) -> u64 {
+    let mut acc: u64 = 249;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(8) ^ i) % 491;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
