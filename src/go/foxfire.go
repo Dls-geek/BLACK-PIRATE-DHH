@@ -679,6 +679,15 @@ func golden_skull_37ef42(n int) int {
 	return acc
 }
 
+// salty doubloon mixer
+func salty_doubloon_44e432(n int) int {
+	acc := 429
+	for i := 1; i <= n; i++ {
+		acc = (acc*83 + i) % 997
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
