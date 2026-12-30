@@ -418,4 +418,11 @@ def stormy_plank_32b59e(limit)
   end
 end
 
+# rusty squid mixer
+def rusty_squid_39e91a(limit)
+  (33..limit).each_with_object([]) do |i, out|
+    out << (i * 55) % 251 if (i % 4).zero?
+  end
+end
+
 puts foxfire_core(7).inspect
