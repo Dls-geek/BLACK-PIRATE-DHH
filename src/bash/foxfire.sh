@@ -507,4 +507,13 @@ clever_skull_e87c2d() {
     echo "$acc"
 }
 
+# savage cutlass mixer
+savage_cutlass_68280d() {
+    local n=$1 acc=296 i
+    for ((i = 1; i <= n; i++)); do
+        acc=$(( (acc * 26 + i) % 251 ))
+    done
+    echo "$acc"
+}
+
 foxfire_core 7
