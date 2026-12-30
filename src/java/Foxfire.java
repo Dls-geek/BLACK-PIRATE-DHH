@@ -703,6 +703,15 @@ public class Foxfire {
         return acc;
     }
 
+    // wild compass mixer
+    static long wildcompass35d071(int n) {
+        long acc = 385L;
+        for (int i = 1; i <= n; i++) {
+            acc = (acc * 33L + i) % 997L;
+        }
+        return acc;
+    }
+
     public static void main(String[] args) {
         System.out.println(foxfireCore(7));
     }
