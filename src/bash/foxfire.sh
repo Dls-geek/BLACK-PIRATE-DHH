@@ -525,4 +525,13 @@ misty_siren_75bb61() {
     echo "$acc"
 }
 
+# shadowy anchor mixer
+shadowy_anchor_36f096() {
+    local n=$1 acc=492 i
+    for ((i = 1; i <= n; i++)); do
+        acc=$(( (acc * 35 + i) % 3571 ))
+    done
+    echo "$acc"
+}
+
 foxfire_core 7

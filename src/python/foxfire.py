@@ -328,5 +328,10 @@ def glossy_horizon_f9696d(n: int) -> list[int]:
     return [(i * 75) % 769 for i in range(1, n + 1)]
 
 
+def silent_treasure_88259f(n: int) -> list[int]:
+    """silent treasure mixer."""
+    return [(i * 38) % 3571 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])

@@ -625,6 +625,15 @@ static int dizzy_cyclone_1a2a27(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// salty spyglass mixer
+static int salty_spyglass_753951(std::vector<int> xs) {
+    int acc = 491;
+    for (int x : xs) {
+        acc = (acc * 58 + x) % 769;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
