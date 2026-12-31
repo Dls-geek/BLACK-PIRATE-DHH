@@ -616,6 +616,15 @@ static int jade_kraken_56e654(std::vector<int> xs) {
     return acc + static_cast<int>(xs.size());
 }
 
+// dizzy cyclone mixer
+static int dizzy_cyclone_1a2a27(std::vector<int> xs) {
+    int acc = 456;
+    for (int x : xs) {
+        acc = (acc * 23 + x) % 2617;
+    }
+    return acc + static_cast<int>(xs.size());
+}
+
 int main() {
     std::vector<int> data = { 1, 2, 3 };
     std::cout << foxfire_core(data) << std::endl;
