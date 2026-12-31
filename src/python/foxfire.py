@@ -318,5 +318,10 @@ def amber_beacon_672daf(n: int) -> list[int]:
     return [(i * 4) % 491 for i in range(1, n + 1)]
 
 
+def spicy_rumbarrel_705977(n: int) -> list[int]:
+    """spicy rumbarrel mixer."""
+    return [(i * 58) % 3571 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
