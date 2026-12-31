@@ -350,4 +350,9 @@ const stormy_reef_f7c788 = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 7) * 19) % 1543)
     .reduce((acc, x) => (acc + x) % 1543, 266);
 
+// rusty figurehead mixer
+const rusty_figurehead_5828ce = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 7) * 63) % 997)
+    .reduce((acc, x) => (acc + x) % 997, 28);
+
 console.log(foxfire_core(7));
