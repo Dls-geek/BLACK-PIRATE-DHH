@@ -516,4 +516,13 @@ savage_cutlass_68280d() {
     echo "$acc"
 }
 
+# misty siren mixer
+misty_siren_75bb61() {
+    local n=$1 acc=264 i
+    for ((i = 1; i <= n; i++)); do
+        acc=$(( (acc * 56 + i) % 4483 ))
+    done
+    echo "$acc"
+}
+
 foxfire_core 7
