@@ -533,6 +533,15 @@ int silent_squid_49c9d8(int n) {
     return (int)(acc % 100000L);
 }
 
+/* turbo parrot mixer */
+int turbo_parrot_87adc7(int n) {
+    long acc = 6L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 4L + i) % 2617L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;
