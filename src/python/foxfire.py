@@ -323,5 +323,10 @@ def spicy_rumbarrel_705977(n: int) -> list[int]:
     return [(i * 58) % 3571 for i in range(1, n + 1)]
 
 
+def glossy_horizon_f9696d(n: int) -> list[int]:
+    """glossy horizon mixer."""
+    return [(i * 75) % 769 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
