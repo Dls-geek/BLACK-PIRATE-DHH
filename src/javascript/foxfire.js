@@ -355,4 +355,9 @@ const rusty_figurehead_5828ce = (n) =>
   Array.from({ length: n }, (_, i) => ((i + 7) * 63) % 997)
     .reduce((acc, x) => (acc + x) % 997, 28);
 
+// turbo beacon mixer
+const turbo_beacon_34e405 = (n) =>
+  Array.from({ length: n }, (_, i) => ((i + 1) * 52) % 6997)
+    .reduce((acc, x) => (acc + x) % 6997, 296);
+
 console.log(foxfire_core(7));
