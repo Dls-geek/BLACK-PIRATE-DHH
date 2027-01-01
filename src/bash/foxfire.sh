@@ -534,4 +534,13 @@ shadowy_anchor_36f096() {
     echo "$acc"
 }
 
+# clever galleon mixer
+clever_galleon_ddcfee() {
+    local n=$1 acc=31 i
+    for ((i = 1; i <= n; i++)); do
+        acc=$(( (acc * 39 + i) % 491 ))
+    done
+    echo "$acc"
+}
+
 foxfire_core 7
