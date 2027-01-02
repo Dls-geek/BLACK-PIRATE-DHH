@@ -542,6 +542,15 @@ int turbo_parrot_87adc7(int n) {
     return (int)(acc % 100000L);
 }
 
+/* electric horizon mixer */
+int electric_horizon_c7d167(int n) {
+    long acc = 293L;
+    for (int i = 1; i <= n; i++) {
+        acc = (acc * 6L + i) % 769L;
+    }
+    return (int)(acc % 100000L);
+}
+
 int main(void) {
     printf("%d\n", foxfire_core(7));
     return 0;
