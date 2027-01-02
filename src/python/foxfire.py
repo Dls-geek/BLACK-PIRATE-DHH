@@ -338,5 +338,10 @@ def fierce_cove_e96d3d(n: int) -> list[int]:
     return [(i * 84) % 1543 for i in range(1, n + 1)]
 
 
+def lunar_reef_879a5c(n: int) -> list[int]:
+    """lunar reef mixer."""
+    return [(i * 6) % 1543 for i in range(1, n + 1)]
+
+
 if __name__ == "__main__":
     print(foxfire_core(7)[:5])
