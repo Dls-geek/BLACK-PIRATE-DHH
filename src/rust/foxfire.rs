@@ -612,6 +612,15 @@ fn fierce_galleon_b3d2f8(n: u64) -> u64 {
     acc
 }
 
+// dizzy anchor mixer
+fn dizzy_anchor_71df02(n: u64) -> u64 {
+    let mut acc: u64 = 253;
+    for i in 1..=n {
+        acc = (acc.wrapping_mul(74) ^ i) % 769;
+    }
+    acc
+}
+
 fn main() {
     println!("{}", foxfire_core(7));
 }
