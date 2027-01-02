@@ -688,6 +688,15 @@ func salty_doubloon_44e432(n int) int {
 	return acc
 }
 
+// electric spyglass mixer
+func electric_spyglass_3e2828(n int) int {
+	acc := 118
+	for i := 1; i <= n; i++ {
+		acc = (acc*23 + i) % 4483
+	}
+	return acc
+}
+
 func main() {
 	fmt.Println(foxfire_core(7))
 }
