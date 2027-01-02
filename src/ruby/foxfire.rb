@@ -425,4 +425,11 @@ def rusty_squid_39e91a(limit)
   end
 end
 
+# quiet cannon mixer
+def quiet_cannon_8e914d(limit)
+  (330..limit).each_with_object([]) do |i, out|
+    out << (i * 94) % 3571 if (i % 3).zero?
+  end
+end
+
 puts foxfire_core(7).inspect
